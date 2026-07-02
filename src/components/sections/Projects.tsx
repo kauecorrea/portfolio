@@ -19,21 +19,21 @@ export default function Projects() {
       description: "Site institucional e plataforma de captação de leads para corretora, com CMS integrado para gerenciamento dinâmico de imóveis.",
       tags: ["TypeScript", "Next.js", "Sanity"],
       github: "https://github.com/kauecorrea",
-      demo: "#",
+      demo: "https://kauecorrea.github.io/corretor-imoveis/",
     },
     {
       title: "Casa Vieira",
       description: "E-commerce/catálogo digital para loja de materiais de construção, com interface otimizada para conversão e alta performance.",
       tags: ["React", "TypeScript", "Vite"],
       github: "https://github.com/kauecorrea",
-      demo: "#",
+      demo: "https://kauecorrea.github.io/casa-vieira/",
     },
     {
       title: "WS Construções",
       description: "Website moderno e rápido para distribuidora de materiais de construção, focando na apresentação de produtos e contato comercial.",
       tags: ["React", "TypeScript", "Vite"],
       github: "https://github.com/kauecorrea",
-      demo: "#",
+      demo: "https://kauecorrea.github.io/ws-construcoes/",
     }
   ];
 
