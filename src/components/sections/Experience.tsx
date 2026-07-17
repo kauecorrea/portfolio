@@ -67,7 +67,7 @@ export default function Experience() {
                     <Calendar size={16} />
                     <span>{exp.period}</span>
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-1 group-hover:text-primary transition-colors">
+                  <h3 className="text-xl font-bold text-foreground mb-1 group-hover:text-primary transition-colors">
                     {exp.role}
                   </h3>
                   <h4 className="text-muted-foreground font-medium mb-4">

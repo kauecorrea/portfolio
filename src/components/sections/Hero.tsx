@@ -36,7 +36,7 @@ export default function Hero() {
           className="text-5xl md:text-7xl lg:text-8xl font-bold font-space-grotesk tracking-tight mb-6"
         >
           Olá, eu sou <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent text-glow">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
             Kauê Corrêa
           </span>
         </motion.h1>
@@ -69,15 +69,14 @@ export default function Hero() {
         >
           <Link
             href="#projetos"
-            className="group flex items-center gap-2 px-8 py-4 bg-primary text-white rounded-full font-medium hover:bg-primary/90 hover:shadow-[0_0_30px_rgba(124,58,237,0.5)] transition-all"
+            className="group flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground rounded-full font-medium hover:bg-primary/90 hover:shadow-[0_0_30px_rgba(124,58,237,0.5)] transition-all"
           >
             Ver Projetos
             <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
           </Link>
-          
           <Link
             href="#contato"
-            className="group flex items-center gap-2 px-8 py-4 glass text-foreground rounded-full font-medium hover:bg-white/5 transition-all"
+            className="group flex items-center gap-2 px-8 py-4 glass text-foreground rounded-full font-medium hover:bg-foreground/5 transition-all"
           >
             Entrar em Contato
           </Link>
@@ -89,13 +88,13 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.5 }}
           className="flex items-center gap-6"
         >
-          <a href="https://github.com/kauecorrea" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-white transition-colors hover:scale-110">
+          <a href="https://github.com/kauecorrea" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors hover:scale-110">
             <GithubIcon size={24} />
           </a>
-          <a href="https://linkedin.com/in/kkauecorrea/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-white transition-colors hover:scale-110">
+          <a href="https://linkedin.com/in/kkauecorrea/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors hover:scale-110">
             <LinkedinIcon size={24} />
           </a>
-          <a href="mailto:kauehenrique08@gmail.com" className="text-muted-foreground hover:text-white transition-colors hover:scale-110">
+          <a href="mailto:kauehenrique08@gmail.com" className="text-muted-foreground hover:text-foreground transition-colors hover:scale-110">
             <Mail size={24} />
           </a>
         </motion.div>

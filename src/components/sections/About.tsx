@@ -44,7 +44,7 @@ export default function About() {
             className="space-y-6 text-muted-foreground leading-relaxed text-lg"
           >
             <p>
-              Sou o <strong className="text-white">Kauê Henrique Corrêa Palheta</strong>, tenho 21 anos e moro em Ananindeua - Pará. 
+              Sou o <strong className="text-foreground">Kauê Henrique Corrêa Palheta</strong>, tenho 21 anos e moro em Ananindeua - Pará. 
               Com um perfil prestativo e foco em resultados, possuo grande facilidade para aprender 
               rápido e me adaptar a mudanças.
             </p>
@@ -76,7 +76,7 @@ export default function About() {
                   <GraduationCap size={24} className="text-primary" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-white">Engenharia de Software</h3>
+                  <h3 className="text-xl font-bold text-foreground">Engenharia de Software</h3>
                   <p className="text-primary">Uniasselvi</p>
                 </div>
               </div>
@@ -88,7 +88,7 @@ export default function About() {
 
             {/* Courses */}
             <div>
-              <h3 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
+              <h3 className="text-xl font-bold text-foreground mb-4 flex items-center gap-2">
                 <BookOpen size={20} className="text-primary" />
                 Cursos Complementares
               </h3>
@@ -98,7 +98,7 @@ export default function About() {
                     <div className="mb-2">
                       {course.icon}
                     </div>
-                    <h4 className="font-bold text-white text-sm mb-1">{course.name}</h4>
+                    <h4 className="font-bold text-foreground text-sm mb-1">{course.name}</h4>
                     <p className="text-xs text-primary mb-2">{course.institution}</p>
                     <p className="text-xs text-muted-foreground">{course.desc}</p>
                   </div>

@@ -56,36 +56,36 @@ export default function Contact() {
             transition={{ duration: 0.5 }}
             className="lg:col-span-2 space-y-8"
           >
-            <h3 className="text-2xl font-bold text-white mb-6">Informações de Contato</h3>
+            <h3 className="text-2xl font-bold text-foreground mb-6">Informações de Contato</h3>
             
             <div className="space-y-6">
               <a href="mailto:kauehenrique08@gmail.com" className="flex items-center gap-4 group">
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-foreground transition-colors">
                   <Mail size={20} />
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">E-mail</p>
-                  <p className="font-medium text-white group-hover:text-primary transition-colors">kauehenrique08@gmail.com</p>
+                  <p className="font-medium text-foreground group-hover:text-primary transition-colors">kauehenrique08@gmail.com</p>
                 </div>
               </a>
               
               <a href="https://wa.me/5591983482098" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-foreground transition-colors">
                   <Phone size={20} />
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Telefone / WhatsApp</p>
-                  <p className="font-medium text-white group-hover:text-primary transition-colors">(91) 98348-2098</p>
+                  <p className="font-medium text-foreground group-hover:text-primary transition-colors">(91) 98348-2098</p>
                 </div>
               </a>
               
               <div className="flex items-center gap-4 group cursor-default">
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-foreground transition-colors">
                   <MapPin size={20} />
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Localização</p>
-                  <p className="font-medium text-white group-hover:text-primary transition-colors">Ananindeua - PA, Brasil</p>
+                  <p className="font-medium text-foreground group-hover:text-primary transition-colors">Ananindeua - PA, Brasil</p>
                 </div>
               </div>
             </div>
@@ -102,57 +102,57 @@ export default function Contact() {
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label htmlFor="name" className="text-sm font-medium text-white">Nome</label>
+                  <label htmlFor="name" className="text-sm font-medium text-foreground">Nome</label>
                   <input 
                     type="text" 
                     id="name" 
                     name="name" 
                     required 
                     placeholder="Seu nome completo"
-                    className="w-full bg-background border border-border rounded-xl px-4 py-3 text-white placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+                    className="w-full bg-background border border-border rounded-xl px-4 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
                   />
                 </div>
                 <div className="space-y-2">
-                  <label htmlFor="email" className="text-sm font-medium text-white">E-mail</label>
+                  <label htmlFor="email" className="text-sm font-medium text-foreground">E-mail</label>
                   <input 
                     type="email" 
                     id="email" 
                     name="email" 
                     required 
                     placeholder="seu.email@exemplo.com"
-                    className="w-full bg-background border border-border rounded-xl px-4 py-3 text-white placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+                    className="w-full bg-background border border-border rounded-xl px-4 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
                   />
                 </div>
               </div>
               
               <div className="space-y-2">
-                <label htmlFor="subject" className="text-sm font-medium text-white">Assunto</label>
+                <label htmlFor="subject" className="text-sm font-medium text-foreground">Assunto</label>
                 <input 
                   type="text" 
                   id="subject" 
                   name="subject" 
                   required 
                   placeholder="Sobre o que quer falar?"
-                  className="w-full bg-background border border-border rounded-xl px-4 py-3 text-white placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+                  className="w-full bg-background border border-border rounded-xl px-4 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
                 />
               </div>
 
               <div className="space-y-2">
-                <label htmlFor="message" className="text-sm font-medium text-white">Mensagem</label>
+                <label htmlFor="message" className="text-sm font-medium text-foreground">Mensagem</label>
                 <textarea 
                   id="message" 
                   name="message" 
                   required 
                   rows={5}
                   placeholder="Sua mensagem..."
-                  className="w-full bg-background border border-border rounded-xl px-4 py-3 text-white placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none"
+                  className="w-full bg-background border border-border rounded-xl px-4 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none"
                 />
               </div>
 
               <button 
                 type="submit" 
                 disabled={isSubmitting}
-                className="w-full flex items-center justify-center gap-2 bg-primary text-white font-medium py-4 rounded-xl hover:bg-primary/90 hover:shadow-[0_0_20px_rgba(124,58,237,0.4)] transition-all disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full flex items-center justify-center gap-2 bg-primary text-primary-foreground font-medium py-4 rounded-xl hover:bg-primary/90 hover:shadow-[0_0_20px_rgba(124,58,237,0.4)] transition-all disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? (
                   "Enviando..."

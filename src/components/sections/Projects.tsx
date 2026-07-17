@@ -88,12 +88,12 @@ export default function Projects() {
                 {/* Header Actions overlaid on image */}
                 <div className="absolute top-4 right-4 flex gap-3 z-20">
                   {project.github !== "#" && (
-                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-background/80 backdrop-blur border border-border flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-colors">
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-background/80 backdrop-blur border border-border flex items-center justify-center text-foreground hover:text-primary-foreground hover:bg-primary hover:border-primary transition-colors">
                       <GithubIcon size={18} />
                     </a>
                   )}
                   {project.demo !== "#" && (
-                    <a href={project.demo} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-background/80 backdrop-blur border border-border flex items-center justify-center text-white hover:bg-primary hover:border-primary transition-colors">
+                    <a href={project.demo} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-background/80 backdrop-blur border border-border flex items-center justify-center text-foreground hover:text-primary-foreground hover:bg-primary hover:border-primary transition-colors">
                       <ExternalLink size={18} />
                     </a>
                   )}
@@ -102,7 +102,7 @@ export default function Projects() {
               
               {/* Project Details */}
               <div className="p-6 md:p-8 flex-1 flex flex-col relative z-10">
-                <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-primary transition-colors">
+                <h3 className="text-2xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
                   {project.title}
                 </h3>
                 <p className="text-muted-foreground text-sm leading-relaxed mb-6">

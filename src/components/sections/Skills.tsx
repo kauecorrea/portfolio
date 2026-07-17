@@ -70,7 +70,7 @@ export default function Skills() {
               <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-primary/20 transition-all">
                 {category.icon}
               </div>
-              <h3 className="text-xl font-bold text-white mb-6">
+              <h3 className="text-xl font-bold text-foreground mb-6">
                 {category.title}
               </h3>
               
