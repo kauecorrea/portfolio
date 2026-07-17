@@ -9,12 +9,12 @@ import Image from "next/image";
 export default function Projects() {
   const projects = [
     {
-      title: "Sistema de controle de rádios",
+      title: "ATHENAS - Sistema de gestão de rádios",
       description: "Plataforma para gestão e controle de equipamentos de rádio comunicação (HT). Auxilia no registro, calibração e manutenção do inventário corporativo.",
       tags: ["React", "Node.js", "MongoDB"],
       github: "https://github.com/kauecorrea",
-      demo: "#",
-      image: null,
+      demo: "https://kauecorrea.github.io/athenas-portfolio/",
+      image: "/projetos/athenas.png", // <- Salve a imagem com este nome na pasta public/projetos
     },
     {
       title: "Corretora de Imóveis",
